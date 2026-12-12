@@ -1,5 +1,5 @@
 // حط هون رابط تطبيق الويب من Google Apps Script (بينتهي بـ /exec)
-const SCRIPT_URL = "PASTE_YOUR_URL_HERE";
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxNG0hYCLCmZlNoPA2hs2JY8_eMDYv-9-Vh8p6QB0PCPl5yVceJl5PuGPT0cYneKiLUGQ/exec";
 
 const form = document.getElementById("form");
 const button = document.getElementById("send");
